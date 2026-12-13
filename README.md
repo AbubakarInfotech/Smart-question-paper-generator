@@ -48,3 +48,5 @@ The project uses the Gradle Secrets plugin. Keep private credentials out of Git 
 ## Notes
 
 This README documents the project based on the checked-in product specification and Android project configuration. Verify individual features in the app before relying on them in production.
+
+screen shots 
